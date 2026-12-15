@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520">
+<rect width="960" height="520" fill="#f7efdb"/>
+<rect x="18" y="18" width="924" height="484" fill="none" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="28" y="28" width="904" height="464" fill="none" stroke="#c9a35c" stroke-width="1"/>
+<text x="480" y="78" font-family="Georgia,serif" font-size="30" fill="#4a2c14" text-anchor="middle">ARA 681 · Catálogo de APIs</text>
+<text x="480" y="106" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#7a5a33" text-anchor="middle">Plataforma Sabor &amp; Rota (demo fictícia, 2026-12-15)</text>
+<text x="90" y="184" font-family="Georgia,serif" font-size="20" fill="#4a2c14">pedidos v2</text>
+<rect x="300" y="160" width="520" height="30" rx="4" fill="#8a5a2b"/>
+<text x="832" y="182" font-family="Georgia,serif" font-size="18" fill="#4a2c14">4 pratos-endpoints</text>
+<text x="90" y="270" font-family="Georgia,serif" font-size="20" fill="#4a2c14">cardapios v1</text>
+<rect x="300" y="246" width="260" height="30" rx="4" fill="#8a5a2b"/>
+<text x="572" y="268" font-family="Georgia,serif" font-size="18" fill="#4a2c14">2 pratos-endpoints</text>
+<text x="90" y="356" font-family="Georgia,serif" font-size="20" fill="#4a2c14">entregas v3</text>
+<rect x="300" y="332" width="260" height="30" rx="4" fill="#8a5a2b"/>
+<text x="572" y="354" font-family="Georgia,serif" font-size="18" fill="#4a2c14">2 pratos-endpoints</text>
+<text x="480" y="468" font-family="Georgia,serif" font-size="16" fill="#7a5a33" text-anchor="middle">total: 8 endpoints · versões v1=3 · v2=3 · v3=2 · depreciados: 1</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+<rect width="160" height="160" rx="28" fill="#4a2c14"/>
+<rect x="34" y="24" width="92" height="104" rx="8" fill="#f7efdb" stroke="#c9a35c" stroke-width="3"/>
+<path d="M48 52 h64 M48 72 h64 M48 92 h44" stroke="#b98d4f" stroke-width="3" stroke-dasharray="2 5"/>
+<text x="80" y="44" font-family="Georgia,serif" font-size="15" fill="#4a2c14" text-anchor="middle">MENU</text>
+<text x="80" y="148" font-family="Georgia,serif" font-size="16" fill="#f7efdb" text-anchor="middle">ARA 681</text>
+</svg>
